@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You, Prajna ❤</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating hearts background -->
+  <div class="hearts" aria-hidden="true">
+    <span>❤</span><span>💗</span><span>❤</span><span>💖</span><span>❤</span>
+    <span>💗</span><span>❤</span><span>💖</span><span>❤</span><span>💗</span>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <p class="tiny">made with love, just for</p>
+    <h1>Prajna</h1>
+    <p class="subtitle">You make every ordinary day feel like magic.</p>
+    <a href="#reasons" class="btn">Scroll down, there's more ↓</a>
+  </header>
+
+  <!-- REASONS (flip cards) -->
+  <section id="reasons" class="section">
+    <h2>Reasons I Love You</h2>
+    <p class="hint">Hover or tap each card 💌</p>
+    <div class="cards">
+
+      <div class="flip" tabindex="0">
+        <div class="flip-inner">
+          <div class="face front">💕<span>Reason #1</span></div>
+          <div class="face back">Your smile can fix my worst day in a second.</div>
+        </div>
+      </div>
+
+      <div class="flip" tabindex="0">
+        <div class="flip-inner">
+          <div class="face front">✨<span>Reason #2</span></div>
+          <div class="face back">You laugh at my silly jokes, even the bad ones.</div>
+        </div>
+      </div>
+
+      <div class="flip" tabindex="0">
+        <div class="flip-inner">
+          <div class="face front">🌙<span>Reason #3</span></div>
+          <div class="face back">With you, even doing nothing feels like the best plan.</div>
+        </div>
+      </div>
+
+      <div class="flip" tabindex="0">
+        <div class="flip-inner">
+          <div class="face front">🌸<span>Reason #4</span></div>
+          <div class="face back">You're kind, strong, and beautiful, inside and out.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section">
+    <h2>Our Story</h2>
+    <div class="timeline">
+
+      <div class="event left">
+        <div class="bubble">
+          <h3>The Day We Met</h3>
+          <p>Add the date and a little memory of how it all started.</p>
+        </div>
+      </div>
+
+      <div class="event right">
+        <div class="bubble">
+          <h3>Our First Date</h3>
+          <p>Where did you go? What did you talk about? Write it here.</p>
+        </div>
+      </div>
+
+      <div class="event left">
+        <div class="bubble">
+          <h3>The Moment I Knew</h3>
+          <p>The exact moment you realised she was the one.</p>
+        </div>
+      </div>
+
+      <div class="event right">
+        <div class="bubble">
+          <h3>Today &amp; Forever</h3>
+          <p>And I'm still falling for you more every single day.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ENVELOPE LETTER (pure CSS using checkbox) -->
+  <section class="section letter-section">
+    <h2>One Last Thing…</h2>
+    <p class="hint">Tap the envelope to open it 💌</p>
+
+    <input type="checkbox" id="open-letter">
+    <label for="open-letter" class="envelope">
+      <div class="flap"></div>
+      <div class="paper">
+        <h3>My Dearest Prajna,</h3>
+        <p>
+          Thank you for being you. For every laugh, every hug, and every
+          moment that made my life brighter. I don't need a perfect day,
+          I just need you in it.
+        </p>
+        <p class="sign">Forever yours, ❤<br>Your Name</p>
+      </div>
+      <div class="pocket"></div>
+    </label>
+  </section>
+
+  <footer>
+    <p>Made with ❤ just for you</p>
+  </footer>
+
+</body>
+</html>
